@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>포토 갤러리 | THE STUDIO</title>
+    <meta name="description" content="THE STUDIO 포토 갤러리 페이지" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- Header -->
+      <header class="site-header">
+        <div class="header-inner">
+          <h1 class="logo">
+            <a href="/index.html">
+              <span class="logo-the">THE</span>
+              <span class="logo-studio">STUDIO</span>
+            </a>
+          </h1>
+          <button type="button" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav">
+            <img src="/assets/aistudio/menu_cc0ede05.png" alt="메뉴" />
+          </button>
+          <nav id="main-nav" class="main-nav" aria-label="주 메뉴">
+            <ul>
+              <li><a href="/intro.html">스튜디오 소개</a></li>
+              <li><a href="/reservation.html">스튜디오 예약</a></li>
+              <li><a href="/blog.html">블로그</a></li>
+              <li><a href="/gallery.html" class="is-active">포토 갤러리</a></li>
+              <li><a href="/location.html">오시는 길</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Sub Banner -->
+      <section class="sub-banner" aria-label="포토 갤러리 배너">
+        <img src="/assets/aistudio/sub_intro_8c7d9499.jpg" alt="포토 갤러리 배너" />
+        <div class="sub-banner-text">
+          <h2>포토 갤러리</h2>
+          <p>THE STUDIO에서 촬영된 다양한 작품을 감상해 보세요.</p>
+        </div>
+      </section>
+
+      <!-- Content -->
+      <main class="main-content">
+        <h2 class="sub-section-title">대표 촬영 포트폴리오</h2>
+
+        <!-- jQuery Slider -->
+        <section class="gallery-slider" aria-label="대표 작품 슬라이드">
+          <div class="slider-track">
+            <div class="slide-item is-active">
+              <img src="/assets/aistudio/photo1_25e747d1.jpg" alt="블랙 골드 색소폰 제품 촬영" />
+              <div class="slide-caption">
+                <h3>제품 스튜디오 촬영 - Saxophone</h3>
+                <p>블랙 아크릴 반사판과 소프트 라이팅 연출</p>
+              </div>
+            </div>
+            <div class="slide-item">
+              <img src="/assets/aistudio/photo2_fc384499.jpg" alt="어쿠스틱 기타 클로즈업" />
+              <div class="slide-caption">
+                <h3>악기 디테일 촬영 - Acoustic Guitar</h3>
+                <p>로우키 조명을 활용한 질감 및 심도 표현</p>
+              </div>
+            </div>
+            <div class="slide-item">
+              <img src="/assets/aistudio/photo3_3dae65d5.jpg" alt="빈티지 마이크와 헤드폰" />
+              <div class="slide-caption">
+                <h3>모노크롬 컨셉 - Studio Mic</h3>
+                <p>메탈릭 하이라이트 강조 스튜디오 촬영</p>
+              </div>
+            </div>
+            <div class="slide-item">
+              <img src="/assets/aistudio/3217-6_6133af99.png" alt="레드 소파 인테리어" />
+              <div class="slide-caption">
+                <h3>인테리어 화보 - Red Lounge</h3>
+                <p>건축적 그림자와 포인트 컬러 공간 연출</p>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="slider-btn slider-prev" aria-label="이전 슬라이드">
+            <img src="/assets/aistudio/pre_c133a7da.png" alt="이전" />
+          </button>
+          <button type="button" class="slider-btn slider-next" aria-label="다음 슬라이드">
+            <img src="/assets/aistudio/next_2f968d78.png" alt="다음" />
+          </button>
+        </section>
+
+        <!-- Category Tabs -->
+        <div class="gallery-tabs" role="tablist" aria-label="갤러리 분류">
+          <button type="button" class="gallery-tab is-active" data-category="all">전체</button>
+          <button type="button" class="gallery-tab" data-category="product">제품·악기</button>
+          <button type="button" class="gallery-tab" data-category="space">스튜디오 공간</button>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="photo-grid">
+          <article class="studio-card js-lightbox-trigger" data-category="product" data-src="/assets/aistudio/photo1_25e747d1.jpg" data-title="Saxophone 제품 촬영" data-desc="블랙 아크릴 반사 연출 · 제품 포트폴리오" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/photo1_25e747d1.jpg" alt="색소폰" /></div>
+            <div class="card-caption"><h3>Saxophone</h3><p>제품·악기 스튜디오 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="product" data-src="/assets/aistudio/photo2_fc384499.jpg" data-title="Acoustic Guitar" data-desc="로우키 조명 · 클로즈업 디테일 컷" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/photo2_fc384499.jpg" alt="어쿠스틱 기타" /></div>
+            <div class="card-caption"><h3>Acoustic Guitar</h3><p>제품·악기 스튜디오 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="product" data-src="/assets/aistudio/photo3_3dae65d5.jpg" data-title="Vintage Microphone" data-desc="모노크롬 컨셉 · 음향 장비 촬영" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/photo3_3dae65d5.jpg" alt="빈티지 마이크" /></div>
+            <div class="card-caption"><h3>Vintage Microphone</h3><p>제품·악기 스튜디오 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="product" data-src="/assets/aistudio/photo4_2e52831d.jpg" data-title="Flute Performance" data-desc="아웃포커싱 세피아 톤 연주 컷" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/photo4_2e52831d.jpg" alt="플루트 연주" /></div>
+            <div class="card-caption"><h3>Flute Performance</h3><p>제품·악기 스튜디오 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="product" data-src="/assets/aistudio/photo5_e159c128.jpg" data-title="Flute Key Detail" data-desc="실버 메탈릭 정밀 접사 촬영" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/photo5_e159c128.jpg" alt="플루트 디테일" /></div>
+            <div class="card-caption"><h3>Flute Key Detail</h3><p>제품·악기 스튜디오 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="space" data-src="/assets/aistudio/3217-6_6133af99.png" data-title="Red Lounge 공간" data-desc="모던 레드 소파 &amp; 사운드 라운지" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/3217-6_6133af99.png" alt="레드 라운지" /></div>
+            <div class="card-caption"><h3>Red Lounge</h3><p>컨셉 스튜디오 공간</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="space" data-src="/assets/aistudio/image1_349754e3.jpg" data-title="촬영 스튜디오 A룸" data-desc="카메라, 조명 등 촬영 장비 완비" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/image1_349754e3.jpg" alt="스튜디오 A룸" /></div>
+            <div class="card-caption"><h3>촬영 스튜디오 A룸</h3><p>라운드 월 인테리어</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="space" data-src="/assets/aistudio/image2_8bfa5c60.jpg" data-title="촬영 스튜디오 B룸" data-desc="카메라, 조명 등 촬영 장비 완비" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/image2_8bfa5c60.jpg" alt="스튜디오 B룸" /></div>
+            <div class="card-caption"><h3>촬영 스튜디오 B룸</h3><p>소품·제품 컨셉 촬영</p></div>
+          </article>
+
+          <article class="studio-card js-lightbox-trigger" data-category="space" data-src="/assets/aistudio/image4_f383cd98.jpg" data-title="촬영 스튜디오 D룸" data-desc="카메라, 조명 등 촬영 장비 완비" tabindex="0" role="button">
+            <div class="card-thumb"><img src="/assets/aistudio/image4_f383cd98.jpg" alt="스튜디오 D룸" /></div>
+            <div class="card-caption"><h3>촬영 스튜디오 D룸</h3><p>클래식 원목 계단 홀</p></div>
+          </article>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-cs">
+            <strong>고객센터</strong>
+            <p class="footer-tel">Tel : 1588-1588</p>
+          </div>
+          <div class="footer-info">
+            <ul class="footer-links">
+              <li><a href="/intro.html">회사소개</a></li>
+              <li><a href="#privacy" class="js-policy-trigger" data-policy="privacy">개인정보처리방침</a></li>
+              <li><a href="#terms" class="js-policy-trigger" data-policy="terms">이용약관</a></li>
+              <li><a href="/location.html">제휴안내</a></li>
+            </ul>
+            <address class="footer-address">
+              <p>주소 : 경기도 용인시 수지구 정평로 123</p>
+              <p>email : photo@korea.com</p>
+              <p class="copyright">COPYRIGHT &copy; 2021 The 스튜디오. ALL RIGHTS RESERVED.</p>
+            </address>
+          </div>
+          <div class="footer-sns">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="페이스북">
+              <img src="/assets/aistudio/facebook_e1085f1d.png" alt="Facebook" />
+            </a>
+            <a href="/blog.html" aria-label="블로그">
+              <img src="/assets/aistudio/blog_26e92532.png" alt="Blog" />
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="인스타그램">
+              <img src="/assets/aistudio/instagram_93fd9955.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="lightbox-box">
+        <button type="button" class="modal-close js-lightbox-close" aria-label="닫기">&times;</button>
+        <button type="button" class="lightbox-nav lightbox-prev" aria-label="이전 사진">
+          <img src="/assets/aistudio/pre_c133a7da.png" alt="이전" />
+        </button>
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <button type="button" class="lightbox-nav lightbox-next" aria-label="다음 사진">
+          <img src="/assets/aistudio/next_2f968d78.png" alt="다음" />
+        </button>
+        <div class="lightbox-caption">
+          <h4 id="lightbox-title"></h4>
+          <p id="lightbox-desc"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="policy-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="policy-box">
+        <div class="policy-header">
+          <h4 id="policy-title">안내</h4>
+          <button type="button" class="modal-close-dark js-policy-close" aria-label="닫기">&times;</button>
+        </div>
+        <div id="policy-body" class="policy-body"></div>
+        <div class="policy-footer">
+          <button type="button" class="btn-primary js-policy-close">확인</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
